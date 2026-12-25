@@ -98,7 +98,7 @@ export default function Home() {
     <main>
       <nav className="nav shell" aria-label="Primary navigation">
         <a className="brand" href="#top" aria-label="Yogesh Roy, home">
-          YR<span>.</span>
+          YOGESHROY<span>.</span>
         </a>
         <div className="nav-links">
           <a href="#work">Work</a>
